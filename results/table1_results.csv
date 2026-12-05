@@ -1,0 +1,4 @@
+model,case,current_mA,J_A_per_m2,poster,moose_s,check
+1d,orbit,5,100.0,269 s (229-315),268.74155005328873,"within range, -0.1% vs 269 s"
+1d,orbit,10,200.0,67 s (57-79),67.18342883587947,"within range, +0.3% vs 67 s"
+1d,orbit,20,400.0,17 s (14-20),16.793706249719758,"within range, -1.2% vs 17 s"

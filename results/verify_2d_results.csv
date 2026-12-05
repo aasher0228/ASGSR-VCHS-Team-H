@@ -1,0 +1,37 @@
+status,test,detail
+PASS,orbit vertical 5 mA,Sand's time 269.1 s vs formula 268.7 s (+0.15%)
+PASS,mass conservation 5 mA,relative drift 0.0e+00
+PASS,no spurious flow 5 mA,peak speed 5.86e-19 m/s (start value 1e-6)
+FAIL,orbit vertical 10 mA,Sand's time 67.9 s vs formula 67.2 s (+1.04%)
+PASS,mass conservation 10 mA,relative drift 0.0e+00
+PASS,no spurious flow 10 mA,peak speed 8.15e-20 m/s (start value 1e-6)
+FAIL,orbit vertical 20 mA,Sand's time 17.6 s vs formula 16.8 s (+4.84%)
+PASS,mass conservation 20 mA,relative drift 0.0e+00
+PASS,no spurious flow 20 mA,peak speed 1.89e-20 m/s (start value 1e-6)
+PASS,horizontal vs vertical file (g = 0),269.1 s vs 269.1 s (-0.00%)
+PASS,steady state below J*,J = 0.5 J* = 22.7 A/m2 (J* = 45.4); cathode 125.0 vs expected 125.0 mol/m3 (0.00% of c0); Sand's time never
+PASS,above J*,"J = 2 J*: Sand's time 326.61 s vs formula 326.08 s (+0.2%, finite-gap effect allowed)"
+INFO,mesh 20x20,Sand's time 295.2 s (+9.86% vs formula)
+INFO,mesh 40x40,Sand's time 269.1 s (+0.15% vs formula)
+INFO,mesh 80x80,Sand's time 268.6 s (-0.06% vs formula)
+INFO,dt tau/500,Sand's time 269.2 s (+0.17% vs formula)
+INFO,dt tau/1000,Sand's time 269.1 s (+0.15% vs formula)
+INFO,dt tau/2000,Sand's time 269.1 s (+0.13% vs formula)
+FAIL,mesh convergence,"errors +9.86%, +0.15%, -0.06% (all within 1%, finest not worse than coarsest)"
+PASS,time-step convergence,"errors +0.17%, +0.15%, +0.13% (all within 1%, finest not worse than coarsest)"
+FAIL,stable stratification at 1 g,run failed
+INFO,"vertical, g = 0.0005",Sand's time 271.8 s (+1.1% vs 268.7 s); peak speed 2.1e-05 m/s
+INFO,"vertical, g = 0.001",Sand's time 280.3 s (+4.3% vs 268.7 s); peak speed 3.0e-05 m/s
+INFO,"vertical, g = 0.002",Sand's time 335.0 s (+24.7% vs 268.7 s); peak speed 4.3e-05 m/s
+INFO,"vertical, g = 0.004",no Sand's time by 403 s; peak speed 6.2e-05 m/s
+INFO,"vertical, g = 0.01",no Sand's time by 403 s; peak speed 9.8e-05 m/s
+INFO,"critical gravity, vertical",between 0.001 g (Sand's time survives) and 0.002 g (erased); poster: ~0.002 g at 5 mA
+INFO,"cathode at bottom, g = 0.0005",Sand's time 269.1 s (+0.1% vs 268.7 s); peak speed 3.7e-06 m/s
+INFO,"cathode at bottom, g = 0.001",Sand's time 269.1 s (+0.1% vs 268.7 s); peak speed 7.6e-06 m/s
+INFO,"cathode at bottom, g = 0.002",Sand's time 269.1 s (+0.2% vs 268.7 s); peak speed 1.8e-05 m/s
+INFO,"cathode at bottom, g = 0.004",Sand's time 269.2 s (+0.2% vs 268.7 s); peak speed 1.6e-04 m/s
+INFO,"cathode at bottom, g = 0.01",no Sand's time by 403 s; peak speed 3.6e-04 m/s
+INFO,"critical gravity, cathode at bottom",between 0.004 g (Sand's time survives) and 0.01 g (erased); poster: ~0.002 g at 5 mA
+INFO,seed amplitude 0.001 (g = 0.005),Sand's time 269.1 s (+0.1%)
+INFO,seed amplitude 0.01 (g = 0.005),Sand's time 269.5 s (+0.3%)
+INFO,seed amplitude 0.05 (g = 0.005),no Sand's time by 403 s
