@@ -1,16 +1,7 @@
 # Python scripts: usage and results
 
-Run all commands from the folder that holds the `.i` input files and the `.py` scripts. Every file the scripts produce goes into `results/` (see `results/README_results.md` for what each file contains).
+Run all scripts from this folder. To run the scripts, you must be in the MOOSE conda environment, and have a MOOSE executable. To compile a moose executable, clone the master MOOSE git repo at `https://github.com/idaholab/moose/tree/master` and build it with NAVIER_STOKES and HEAT_TRANSFER enabled. The MOOSE executable should becalled chazaviel. Then, run `conda activate moose`.
 
-The MOOSE runs need MOOSE's conda environment, so start the shell with `conda activate moose` first. The scripts find the MOOSE executable as `chazaviel/chazaviel-opt` by default; pass `--exe /path/to/chazaviel-opt` to use another one. Add `--mpi 4` to run each MOOSE job on 4 cores.
-
-**Keep the scripts together.** `verify_2d.py`, `validate_bard.py` and `plot_bard.py` import from the others.
-
-**Moving old files.** If you have result files in the main folder from before this change, move them with:
-```
-mkdir -p results && mv *.csv *.png *.log results/
-```
-(Do not move the `.i` or `.py` files.)
 
 ---
 
@@ -101,18 +92,3 @@ python plot_bard.py --series "drho 0.079=results/bard_results_drho079.csv"   # o
 python plot_bard.py --out results/my_figure.png
 ```
 - **Results:** `results/bard_poster.png`, a three-panel figure, and a printed threshold bracket for each orientation. It needs no MOOSE runs, so it is quick to rerun after changing the styling.
-
----
-
-## Which script to use for what
-
-| Question | Script |
-|---|---|
-| Do the poster's orbit numbers (269, 67, 17 s) come out? | `run_poster_table.py` |
-| Does the 2D model reproduce diffusion and convection correctly? | `verify_2d.py` |
-| How does the model compare with Bard (1961)? | `validate_bard.py`, then `plot_bard.py` |
-| What happened in one 2D run? | `analyze_convection.py` |
-| What happened in one voltage run? | `analyze_voltage.py` |
-| Is a simulated time consistent with the formula? | `sand_analytic.py` |
-
-Note: if you still have an older `analyze_voltage_fixed.py` in your folder, the current `analyze_voltage.py` replaces it, so you can delete the old one.
