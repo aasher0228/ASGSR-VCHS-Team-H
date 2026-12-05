@@ -1,4 +1,4 @@
-# Python scripts: usage and results
+# Models and script usage
 
 Run all scripts from this folder. To run the scripts, you must be in the MOOSE conda environment, and have a MOOSE executable. To compile a moose executable, clone the master MOOSE git repo at `https://github.com/idaholab/moose/tree/master` and build it with NAVIER_STOKES and HEAT_TRANSFER enabled. The MOOSE executable should becalled chazaviel. Then, run `conda activate moose`.
 
